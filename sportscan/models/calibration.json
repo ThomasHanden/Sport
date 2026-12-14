@@ -1,0 +1,1025 @@
+{
+ "default_error": 0.05,
+ "models": {
+  "NFL": "nfl-1.1",
+  "NBA": "nba-1.0"
+ },
+ "families": {
+  "NBA:assists": {
+   "slope": 1.0998,
+   "shift": 0.0974,
+   "error": 0.015,
+   "test_lines": 32362,
+   "test_games": 354,
+   "test_forecast": 0.3391,
+   "test_actual": 0.3355,
+   "test_brier": 0.1457,
+   "test_baseline": 0.2085,
+   "test_error": 0.0027
+  },
+  "NBA:double_double": {
+   "slope": 1.0375,
+   "shift": 0.1472,
+   "error": 0.015,
+   "test_lines": 3142,
+   "test_games": 354,
+   "test_forecast": 0.1615,
+   "test_actual": 0.161,
+   "test_brier": 0.1084,
+   "test_baseline": 0.1351,
+   "test_error": 0.015
+  },
+  "NBA:margin": {
+   "slope": 1.013,
+   "shift": -0.038,
+   "error": 0.015,
+   "test_lines": 2780,
+   "test_games": 354,
+   "test_forecast": 0.5262,
+   "test_actual": 0.5022,
+   "test_brier": 0.1866,
+   "test_baseline": 0.212,
+   "test_error": 0.0039
+  },
+  "NBA:points": {
+   "slope": 1.0126,
+   "shift": 0.0469,
+   "error": 0.015,
+   "test_lines": 40892,
+   "test_games": 354,
+   "test_forecast": 0.3719,
+   "test_actual": 0.3615,
+   "test_brier": 0.1488,
+   "test_baseline": 0.2164,
+   "test_error": 0.0098
+  },
+  "NBA:pra": {
+   "slope": 0.9789,
+   "shift": 0.0082,
+   "error": 0.015,
+   "test_lines": 33205,
+   "test_games": 354,
+   "test_forecast": 0.4106,
+   "test_actual": 0.3988,
+   "test_brier": 0.1477,
+   "test_baseline": 0.2181,
+   "test_error": 0.0129
+  },
+  "NBA:rebounds": {
+   "slope": 1.024,
+   "shift": 0.0052,
+   "error": 0.015,
+   "test_lines": 37113,
+   "test_games": 354,
+   "test_forecast": 0.3779,
+   "test_actual": 0.3719,
+   "test_brier": 0.157,
+   "test_baseline": 0.2109,
+   "test_error": 0.0
+  },
+  "NBA:team_total": {
+   "slope": 1.0096,
+   "shift": -0.1209,
+   "error": 0.0311,
+   "test_lines": 4175,
+   "test_games": 354,
+   "test_forecast": 0.543,
+   "test_actual": 0.5059,
+   "test_brier": 0.1807,
+   "test_baseline": 0.1933,
+   "test_error": 0.0311
+  },
+  "NBA:threes": {
+   "slope": 1.0864,
+   "shift": 0.0786,
+   "error": 0.015,
+   "test_lines": 27056,
+   "test_games": 354,
+   "test_forecast": 0.3346,
+   "test_actual": 0.3332,
+   "test_brier": 0.1522,
+   "test_baseline": 0.1892,
+   "test_error": 0.0
+  },
+  "NBA:total": {
+   "slope": 1.034,
+   "shift": -0.1425,
+   "error": 0.0442,
+   "test_lines": 2463,
+   "test_games": 354,
+   "test_forecast": 0.5681,
+   "test_actual": 0.5213,
+   "test_brier": 0.189,
+   "test_baseline": 0.197,
+   "test_error": 0.0442
+  },
+  "NBA:triple_double": {
+   "slope": 0.9396,
+   "shift": 0.0825,
+   "error": 0.05,
+   "test_lines": 265,
+   "test_games": 354,
+   "test_forecast": 0.0764,
+   "test_actual": 0.0717,
+   "test_brier": 0.0623,
+   "test_baseline": 0.0666,
+   "test_error": 0.0
+  },
+  "NBA:winner": {
+   "slope": 1.0209,
+   "shift": -0.0217,
+   "error": 0.0704,
+   "test_lines": 354,
+   "test_games": 354,
+   "test_forecast": 0.5388,
+   "test_actual": 0.5028,
+   "test_brier": 0.2124,
+   "test_baseline": 0.25,
+   "test_error": 0.0704
+  },
+  "NFL:completions": {
+   "slope": 0.9721,
+   "shift": -0.1166,
+   "error": 0.015,
+   "test_lines": 1628,
+   "test_games": 207,
+   "test_forecast": 0.4523,
+   "test_actual": 0.4484,
+   "test_brier": 0.1974,
+   "test_baseline": 0.2028,
+   "test_error": 0.0
+  },
+  "NFL:interceptions": {
+   "slope": 1.0102,
+   "shift": -0.0001,
+   "error": 0.0324,
+   "test_lines": 814,
+   "test_games": 207,
+   "test_forecast": 0.3159,
+   "test_actual": 0.3305,
+   "test_brier": 0.1917,
+   "test_baseline": 0.1886,
+   "test_error": 0.0324
+  },
+  "NFL:margin": {
+   "slope": 1.0761,
+   "shift": -0.0309,
+   "error": 0.015,
+   "test_lines": 1844,
+   "test_games": 207,
+   "test_forecast": 0.5241,
+   "test_actual": 0.5108,
+   "test_brier": 0.1763,
+   "test_baseline": 0.2013,
+   "test_error": 0.0
+  },
+  "NFL:pass_attempts": {
+   "slope": 0.9377,
+   "shift": -0.0557,
+   "error": 0.015,
+   "test_lines": 1628,
+   "test_games": 207,
+   "test_forecast": 0.4053,
+   "test_actual": 0.4023,
+   "test_brier": 0.1986,
+   "test_baseline": 0.1999,
+   "test_error": 0.0
+  },
+  "NFL:passing_tds": {
+   "slope": 0.9641,
+   "shift": -0.0041,
+   "error": 0.015,
+   "test_lines": 1221,
+   "test_games": 207,
+   "test_forecast": 0.4696,
+   "test_actual": 0.4701,
+   "test_brier": 0.1874,
+   "test_baseline": 0.1944,
+   "test_error": 0.0
+  },
+  "NFL:passing_yards": {
+   "slope": 1.0313,
+   "shift": 0.0384,
+   "error": 0.0215,
+   "test_lines": 2442,
+   "test_games": 207,
+   "test_forecast": 0.4396,
+   "test_actual": 0.4582,
+   "test_brier": 0.2001,
+   "test_baseline": 0.207,
+   "test_error": 0.0215
+  },
+  "NFL:receiving_yards": {
+   "slope": 1.0062,
+   "shift": 0.0161,
+   "error": 0.015,
+   "test_lines": 18950,
+   "test_games": 207,
+   "test_forecast": 0.3022,
+   "test_actual": 0.2954,
+   "test_brier": 0.1452,
+   "test_baseline": 0.1977,
+   "test_error": 0.0099
+  },
+  "NFL:receptions": {
+   "slope": 1.0146,
+   "shift": -0.0069,
+   "error": 0.0188,
+   "test_lines": 16360,
+   "test_games": 207,
+   "test_forecast": 0.3263,
+   "test_actual": 0.3122,
+   "test_brier": 0.1463,
+   "test_baseline": 0.2008,
+   "test_error": 0.0122
+  },
+  "NFL:rush_attempts": {
+   "slope": 0.9874,
+   "shift": 0.0363,
+   "error": 0.015,
+   "test_lines": 4268,
+   "test_games": 207,
+   "test_forecast": 0.3669,
+   "test_actual": 0.3641,
+   "test_brier": 0.1405,
+   "test_baseline": 0.2265,
+   "test_error": 0.0
+  },
+  "NFL:rushing_yards": {
+   "slope": 0.9691,
+   "shift": -0.0386,
+   "error": 0.015,
+   "test_lines": 8214,
+   "test_games": 207,
+   "test_forecast": 0.325,
+   "test_actual": 0.3152,
+   "test_brier": 0.1392,
+   "test_baseline": 0.2091,
+   "test_error": 0.0049
+  },
+  "NFL:scrimmage_yards": {
+   "slope": 1.0042,
+   "shift": 0.0033,
+   "error": 0.015,
+   "test_lines": 12115,
+   "test_games": 207,
+   "test_forecast": 0.3109,
+   "test_actual": 0.3019,
+   "test_brier": 0.1431,
+   "test_baseline": 0.2007,
+   "test_error": 0.0087
+  },
+  "NFL:team_total": {
+   "slope": 1.0124,
+   "shift": -0.0026,
+   "error": 0.015,
+   "test_lines": 2480,
+   "test_games": 207,
+   "test_forecast": 0.5319,
+   "test_actual": 0.5266,
+   "test_brier": 0.1917,
+   "test_baseline": 0.2067,
+   "test_error": 0.0
+  },
+  "NFL:total": {
+   "slope": 0.9816,
+   "shift": -0.0421,
+   "error": 0.015,
+   "test_lines": 1449,
+   "test_games": 207,
+   "test_forecast": 0.5572,
+   "test_actual": 0.5397,
+   "test_brier": 0.2112,
+   "test_baseline": 0.2174,
+   "test_error": 0.0
+  },
+  "NFL:touchdowns": {
+   "slope": 1.0068,
+   "shift": 0.03,
+   "error": 0.015,
+   "test_lines": 5939,
+   "test_games": 207,
+   "test_forecast": 0.164,
+   "test_actual": 0.1596,
+   "test_brier": 0.1172,
+   "test_baseline": 0.1314,
+   "test_error": 0.0
+  },
+  "NFL:winner": {
+   "slope": 1.0448,
+   "shift": -0.0318,
+   "error": 0.0527,
+   "test_lines": 206,
+   "test_games": 206,
+   "test_forecast": 0.5433,
+   "test_actual": 0.5243,
+   "test_brier": 0.2133,
+   "test_baseline": 0.2494,
+   "test_error": 0.0527
+  }
+ },
+ "reliability": {
+  "NFL": [
+   {
+    "bucket": "0-10%",
+    "forecast": 0.0156,
+    "actual": 0.0153,
+    "lines": 95846
+   },
+   {
+    "bucket": "10-20%",
+    "forecast": 0.1462,
+    "actual": 0.1398,
+    "lines": 14700
+   },
+   {
+    "bucket": "20-30%",
+    "forecast": 0.2479,
+    "actual": 0.2351,
+    "lines": 10085
+   },
+   {
+    "bucket": "30-40%",
+    "forecast": 0.3489,
+    "actual": 0.333,
+    "lines": 7553
+   },
+   {
+    "bucket": "40-50%",
+    "forecast": 0.4493,
+    "actual": 0.4388,
+    "lines": 6552
+   },
+   {
+    "bucket": "50-60%",
+    "forecast": 0.5485,
+    "actual": 0.5379,
+    "lines": 5670
+   },
+   {
+    "bucket": "60-70%",
+    "forecast": 0.6499,
+    "actual": 0.6391,
+    "lines": 5065
+   },
+   {
+    "bucket": "70-80%",
+    "forecast": 0.7491,
+    "actual": 0.7491,
+    "lines": 4619
+   },
+   {
+    "bucket": "80-90%",
+    "forecast": 0.8474,
+    "actual": 0.8405,
+    "lines": 4063
+   },
+   {
+    "bucket": "90-100%",
+    "forecast": 0.945,
+    "actual": 0.9448,
+    "lines": 2626
+   }
+  ],
+  "NBA": [
+   {
+    "bucket": "0-10%",
+    "forecast": 0.0253,
+    "actual": 0.0232,
+    "lines": 118436
+   },
+   {
+    "bucket": "10-20%",
+    "forecast": 0.1464,
+    "actual": 0.1373,
+    "lines": 30819
+   },
+   {
+    "bucket": "20-30%",
+    "forecast": 0.2479,
+    "actual": 0.2377,
+    "lines": 21645
+   },
+   {
+    "bucket": "30-40%",
+    "forecast": 0.3485,
+    "actual": 0.3376,
+    "lines": 17600
+   },
+   {
+    "bucket": "40-50%",
+    "forecast": 0.4486,
+    "actual": 0.4395,
+    "lines": 14802
+   },
+   {
+    "bucket": "50-60%",
+    "forecast": 0.5492,
+    "actual": 0.5429,
+    "lines": 13315
+   },
+   {
+    "bucket": "60-70%",
+    "forecast": 0.6496,
+    "actual": 0.6381,
+    "lines": 12561
+   },
+   {
+    "bucket": "70-80%",
+    "forecast": 0.7496,
+    "actual": 0.7398,
+    "lines": 11989
+   },
+   {
+    "bucket": "80-90%",
+    "forecast": 0.8503,
+    "actual": 0.8451,
+    "lines": 12272
+   },
+   {
+    "bucket": "90-100%",
+    "forecast": 0.9538,
+    "actual": 0.947,
+    "lines": 14845
+   }
+  ]
+ },
+ "periods": {
+  "NFL": {
+   "tuned_on": "2023 to 2025 regular seasons",
+   "tested_on": "2026 regular season, weeks 1 to 14",
+   "test_games": 207,
+   "test_lines": 156779
+  },
+  "NBA": {
+   "tuned_on": "2025-26 regular season (who played was known)",
+   "tested_on": "2026-27 regular season through Dec 13, using each day's injury report",
+   "test_games": 354,
+   "test_lines": 268284
+  }
+ },
+ "price_test": {
+  "NFL": {
+   "hours": 3,
+   "period": "Oct 15 to Dec 13",
+   "games": 128,
+   "contracts": 88768,
+   "market_brier": 0.1568,
+   "model_brier": 0.1629,
+   "market": [
+    {
+     "bucket": "0-10%",
+     "forecast": 0.0595,
+     "actual": 0.0642,
+     "lines": 21291
+    },
+    {
+     "bucket": "10-20%",
+     "forecast": 0.1444,
+     "actual": 0.1526,
+     "lines": 15727
+    },
+    {
+     "bucket": "20-30%",
+     "forecast": 0.2455,
+     "actual": 0.2488,
+     "lines": 10657
+    },
+    {
+     "bucket": "30-40%",
+     "forecast": 0.3466,
+     "actual": 0.3537,
+     "lines": 7984
+    },
+    {
+     "bucket": "40-50%",
+     "forecast": 0.4487,
+     "actual": 0.4504,
+     "lines": 7753
+    },
+    {
+     "bucket": "50-60%",
+     "forecast": 0.5463,
+     "actual": 0.5555,
+     "lines": 7158
+    },
+    {
+     "bucket": "60-70%",
+     "forecast": 0.6472,
+     "actual": 0.6456,
+     "lines": 5801
+    },
+    {
+     "bucket": "70-80%",
+     "forecast": 0.7483,
+     "actual": 0.7406,
+     "lines": 5648
+    },
+    {
+     "bucket": "80-90%",
+     "forecast": 0.8443,
+     "actual": 0.8398,
+     "lines": 4830
+    },
+    {
+     "bucket": "90-100%",
+     "forecast": 0.9357,
+     "actual": 0.9416,
+     "lines": 1919
+    }
+   ],
+   "picks": {
+    "picks": 780,
+    "games": 123,
+    "model": 0.6353,
+    "low": 0.5121,
+    "needed": 0.4349,
+    "won": 0.4368,
+    "se": 0.0182
+   },
+   "gaps": [
+    {
+     "above": 0.0,
+     "upto": 0.12,
+     "picks": 115,
+     "games": 75,
+     "model": 0.6094,
+     "low": 0.5509,
+     "needed": 0.5192,
+     "won": 0.5348,
+     "se": 0.0287
+    },
+    {
+     "above": 0.12,
+     "upto": 0.2,
+     "picks": 329,
+     "games": 108,
+     "model": 0.6055,
+     "low": 0.4897,
+     "needed": 0.4421,
+     "won": 0.4694,
+     "se": 0.0294
+    },
+    {
+     "above": 0.2,
+     "upto": 1.0,
+     "picks": 336,
+     "games": 100,
+     "model": 0.6733,
+     "low": 0.5208,
+     "needed": 0.3991,
+     "won": 0.3713,
+     "se": 0.0272
+    }
+   ],
+   "families": {
+    "completions": {
+     "picks": 39,
+     "games": 38,
+     "model": 0.6211,
+     "low": 0.5194,
+     "needed": 0.4456,
+     "won": 0.4103,
+     "se": 0.077,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "pass_attempts": {
+     "picks": 39,
+     "games": 34,
+     "model": 0.5949,
+     "low": 0.4884,
+     "needed": 0.4291,
+     "won": 0.4359,
+     "se": 0.0736,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "passing_yards": {
+     "picks": 46,
+     "games": 41,
+     "model": 0.7099,
+     "low": 0.6161,
+     "needed": 0.553,
+     "won": 0.6304,
+     "se": 0.0636,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "receiving_yards": {
+     "picks": 117,
+     "games": 70,
+     "model": 0.6476,
+     "low": 0.523,
+     "needed": 0.4518,
+     "won": 0.5192,
+     "se": 0.0432,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "receptions": {
+     "picks": 131,
+     "games": 72,
+     "model": 0.6486,
+     "low": 0.5125,
+     "needed": 0.4372,
+     "won": 0.4494,
+     "se": 0.0427,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "rush_attempts": {
+     "picks": 108,
+     "games": 75,
+     "model": 0.6245,
+     "low": 0.4628,
+     "needed": 0.3468,
+     "won": 0.3333,
+     "se": 0.0423,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "rushing_yards": {
+     "picks": 136,
+     "games": 88,
+     "model": 0.6496,
+     "low": 0.5143,
+     "needed": 0.4308,
+     "won": 0.4003,
+     "se": 0.0391,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "scrimmage_yards": {
+     "picks": 49,
+     "games": 45,
+     "model": 0.735,
+     "low": 0.5894,
+     "needed": 0.4984,
+     "won": 0.449,
+     "se": 0.0633,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    },
+    "touchdowns": {
+     "picks": 100,
+     "games": 69,
+     "model": 0.549,
+     "low": 0.4806,
+     "needed": 0.4307,
+     "won": 0.4262,
+     "se": 0.0377,
+     "edge": 0.004,
+     "edge_low": -0.017,
+     "proven": false
+    }
+   }
+  },
+  "NBA": {
+   "hours": 3,
+   "period": "Oct 23 to Dec 13",
+   "games": 354,
+   "contracts": 157352,
+   "market_brier": 0.161,
+   "model_brier": 0.1643,
+   "market": [
+    {
+     "bucket": "0-10%",
+     "forecast": 0.0593,
+     "actual": 0.061,
+     "lines": 26397
+    },
+    {
+     "bucket": "10-20%",
+     "forecast": 0.1453,
+     "actual": 0.145,
+     "lines": 24367
+    },
+    {
+     "bucket": "20-30%",
+     "forecast": 0.2458,
+     "actual": 0.2438,
+     "lines": 17657
+    },
+    {
+     "bucket": "30-40%",
+     "forecast": 0.3477,
+     "actual": 0.3454,
+     "lines": 15011
+    },
+    {
+     "bucket": "40-50%",
+     "forecast": 0.4467,
+     "actual": 0.4461,
+     "lines": 14527
+    },
+    {
+     "bucket": "50-60%",
+     "forecast": 0.5483,
+     "actual": 0.5424,
+     "lines": 13748
+    },
+    {
+     "bucket": "60-70%",
+     "forecast": 0.6461,
+     "actual": 0.6368,
+     "lines": 11794
+    },
+    {
+     "bucket": "70-80%",
+     "forecast": 0.7481,
+     "actual": 0.7467,
+     "lines": 12399
+    },
+    {
+     "bucket": "80-90%",
+     "forecast": 0.8477,
+     "actual": 0.8473,
+     "lines": 13024
+    },
+    {
+     "bucket": "90-100%",
+     "forecast": 0.932,
+     "actual": 0.9375,
+     "lines": 8428
+    }
+   ],
+   "picks": {
+    "picks": 678,
+    "games": 218,
+    "model": 0.7644,
+    "low": 0.6414,
+    "needed": 0.5731,
+    "won": 0.5562,
+    "se": 0.0222
+   },
+   "gaps": [
+    {
+     "above": 0.0,
+     "upto": 0.12,
+     "picks": 112,
+     "games": 86,
+     "model": 0.9143,
+     "low": 0.8567,
+     "needed": 0.8252,
+     "won": 0.8334,
+     "se": 0.0385
+    },
+    {
+     "above": 0.12,
+     "upto": 0.2,
+     "picks": 287,
+     "games": 158,
+     "model": 0.7531,
+     "low": 0.6335,
+     "needed": 0.5871,
+     "won": 0.5938,
+     "se": 0.0322
+    },
+    {
+     "above": 0.2,
+     "upto": 1.0,
+     "picks": 279,
+     "games": 109,
+     "model": 0.7159,
+     "low": 0.5631,
+     "needed": 0.4575,
+     "won": 0.4063,
+     "se": 0.0336
+    }
+   ],
+   "families": {
+    "assists": {
+     "picks": 138,
+     "games": 103,
+     "model": 0.8237,
+     "low": 0.7153,
+     "needed": 0.6555,
+     "won": 0.6346,
+     "se": 0.0398,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "double_double": {
+     "picks": 49,
+     "games": 43,
+     "model": 0.8323,
+     "low": 0.7295,
+     "needed": 0.6574,
+     "won": 0.6939,
+     "se": 0.0636,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "margin": {
+     "picks": 15,
+     "games": 15,
+     "model": 0.6376,
+     "low": 0.4982,
+     "needed": 0.4506,
+     "won": 0.5333,
+     "se": 0.1226,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "points": {
+     "picks": 145,
+     "games": 104,
+     "model": 0.7376,
+     "low": 0.6034,
+     "needed": 0.5317,
+     "won": 0.4814,
+     "se": 0.0392,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "pra": {
+     "picks": 114,
+     "games": 82,
+     "model": 0.7104,
+     "low": 0.5563,
+     "needed": 0.4726,
+     "won": 0.4446,
+     "se": 0.0429,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "rebounds": {
+     "picks": 147,
+     "games": 106,
+     "model": 0.7814,
+     "low": 0.6712,
+     "needed": 0.5996,
+     "won": 0.5995,
+     "se": 0.0373,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "team_total": {
+     "picks": 26,
+     "games": 26,
+     "model": 0.7276,
+     "low": 0.6104,
+     "needed": 0.5605,
+     "won": 0.5385,
+     "se": 0.0974,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "threes": {
+     "picks": 30,
+     "games": 28,
+     "model": 0.7632,
+     "low": 0.6516,
+     "needed": 0.6062,
+     "won": 0.5977,
+     "se": 0.0753,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    },
+    "total": {
+     "picks": 10,
+     "games": 10,
+     "model": 0.6408,
+     "low": 0.5051,
+     "needed": 0.4572,
+     "won": 0.5,
+     "se": 0.156,
+     "edge": -0.0153,
+     "edge_low": -0.038,
+     "proven": false
+    }
+   }
+  }
+ },
+ "built_at": "2026-12-14T19:40:21Z",
+ "nfl": {
+  "play_rate": {
+   "cleared": 0.96,
+   "": 0.965,
+   "Questionable": 0.738,
+   "Questionable|Limited": 0.767,
+   "Out": 0.002,
+   "Out|DNP": 0.0,
+   "Questionable|DNP": 0.526,
+   "Doubtful": 0.009,
+   "Doubtful|DNP": 0.0,
+   "Questionable|Full": 0.894
+  },
+  "margin_weights": {
+   "0": 1.188,
+   "1": 0.9,
+   "2": 1.123,
+   "3": 1.692,
+   "4": 0.769,
+   "5": 1.144,
+   "6": 1.155,
+   "7": 1.307,
+   "8": 1.018,
+   "9": 0.537,
+   "10": 0.901,
+   "11": 0.493,
+   "12": 0.69,
+   "13": 0.597,
+   "14": 1.131,
+   "15": 0.637,
+   "16": 1.001,
+   "17": 1.005,
+   "18": 0.83,
+   "19": 0.731,
+   "20": 0.947,
+   "21": 0.899,
+   "22": 0.734,
+   "23": 1.056,
+   "24": 1.105,
+   "25": 0.895,
+   "26": 1.159,
+   "27": 0.833,
+   "28": 1.296,
+   "29": 0.878,
+   "30": 0.945,
+   "31": 1.375,
+   "32": 0.966,
+   "33": 0.965,
+   "34": 1.261,
+   "35": 1.0,
+   "36": 1.0,
+   "37": 1.0,
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "52": 1.0,
+   "53": 1.0,
+   "54": 1.0,
+   "55": 1.0,
+   "56": 1.0,
+   "57": 1.0,
+   "58": 1.0,
+   "59": 1.0
+  }
+ },
+ "closing_line": {
+  "NFL": {
+   "games": 206,
+   "model_brier": 0.2132,
+   "book_brier": 0.2095,
+   "model_margin_rmse": 12.3,
+   "book_margin_rmse": 11.97,
+   "model_total_rmse": 14.08,
+   "book_total_rmse": 13.57
+  }
+ },
+ "disagreement": {
+  "NFL": [
+   {
+    "gap": 0.05,
+    "bets": 1268,
+    "model": 0.5221,
+    "book": 0.4212,
+    "actual": 0.4235
+   },
+   {
+    "gap": 0.1,
+    "bets": 525,
+    "model": 0.5433,
+    "book": 0.4021,
+    "actual": 0.419
+   },
+   {
+    "gap": 0.15,
+    "bets": 156,
+    "model": 0.5936,
+    "book": 0.4035,
+    "actual": 0.3974
+   }
+  ],
+  "seasons": "2023 to 2026"
+ }
+}

@@ -1,0 +1,10 @@
+streamlit==1.50.0
+pandas==2.3.3
+numpy==2.0.2
+pyarrow==21.0.0
+requests==2.32.5
+altair>=5,<6
+tzdata
+# urllib3 2.x warns on every run with the LibreSSL build that ships with macOS Python 3.9
+urllib3<2
+pytest==8.4.2

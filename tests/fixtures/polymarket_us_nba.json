@@ -1,0 +1,1651 @@
+{
+ "id": "329988",
+ "slug": "nba-phi-orl-2026-12-14",
+ "title": "PHI 76ers vs. ORL Magic",
+ "startDate": "2026-12-15T00:00:00Z",
+ "startTime": "2026-12-15T00:00:00Z",
+ "markets": [
+  {
+   "id": "3495458",
+   "question": "Will the PHI 76ers cover -1.5 vs the ORL Magic in PHI 76ers vs. ORL Magic?",
+   "slug": "asc-nba-phi-orl-2026-12-14-neg-1pt5",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-13T23:30:42Z",
+   "description": "This market will settle to Yes if Philadelphia 76ers covers a -1.5 point spread in the Philadelphia 76ers vs Orlando Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "spreads",
+   "closed": false,
+   "createdAt": "2026-12-13T23:30:42Z",
+   "updatedAt": "2026-12-14T03:24:41Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_team_full_game_spread",
+   "line": -1.5,
+   "marketSides": [
+    {
+     "id": "6990150",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nba-phi-orl-2026-12-14-neg-1pt5",
+     "createdAt": "2026-12-13T23:30:42Z",
+     "updatedAt": "2026-12-13T23:30:42Z",
+     "description": "-1.50",
+     "price": "0.5300",
+     "marketId": 3495458,
+     "long": true,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#EB174C",
+       "dark": "#A8383A"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.5400",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6990151",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nba-phi-orl-2026-12-14-neg-1pt5",
+     "createdAt": "2026-12-13T23:30:42Z",
+     "updatedAt": "2026-12-13T23:30:42Z",
+     "description": "+1.50",
+     "price": "0.5400",
+     "marketId": 3495458,
+     "long": false,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007CC6",
+       "dark": "#4B6ECC"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.47",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"-1.50\",\"+1.50\"]",
+   "outcomePrices": "[\"0.5300\",\"0.5400\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_SPREAD",
+   "hidden": false,
+   "tags": [],
+   "title": "Philadelphia 76ers wins by over 1.5 points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.5300",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.5400",
+    "currency": "USD"
+   },
+   "titleShort": "PHI -1.5",
+   "ep3SyncedAt": "2026-12-13T23:30:42Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3497721",
+   "question": "Will the total in PHI 76ers vs. ORL Magic be more than 210.5?",
+   "slug": "tsc-nba-phi-orl-2026-12-14-210pt5",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-14T01:00:27Z",
+   "description": "This market will settle to Yes if PHI 76ers and ORL Magic combine for over 210.5 points in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-14T01:00:28Z",
+   "updatedAt": "2026-12-14T03:27:07Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_team_full_game_total",
+   "line": 210.5,
+   "marketSides": [
+    {
+     "id": "6994676",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nba-phi-orl-2026-12-14-210pt5",
+     "createdAt": "2026-12-14T01:00:28Z",
+     "updatedAt": "2026-12-14T01:00:28Z",
+     "description": "Over",
+     "price": "0.4900",
+     "marketId": 3497721,
+     "long": true,
+     "quote": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6994677",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nba-phi-orl-2026-12-14-210pt5",
+     "createdAt": "2026-12-14T01:00:28Z",
+     "updatedAt": "2026-12-14T01:00:28Z",
+     "description": "Under",
+     "price": "0.5000",
+     "marketId": 3497721,
+     "long": false,
+     "quote": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.4900\",\"0.5000\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Over 210.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.4900",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.5000",
+    "currency": "USD"
+   },
+   "titleShort": "Over 210.5 points",
+   "ep3SyncedAt": "2026-12-14T01:00:28Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3495493",
+   "question": "Will the total in PHI 76ers vs. ORL Magic be more than 211.5?",
+   "slug": "tsc-nba-phi-orl-2026-12-14-211pt5",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-13T23:31:00Z",
+   "description": "This market will settle to Yes if PHI 76ers and ORL Magic combine for over 211.5 points in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-13T23:31:00Z",
+   "updatedAt": "2026-12-14T00:57:33Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_team_full_game_total",
+   "line": 211.5,
+   "marketSides": [
+    {
+     "id": "6990220",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nba-phi-orl-2026-12-14-211pt5",
+     "createdAt": "2026-12-13T23:31:00Z",
+     "updatedAt": "2026-12-13T23:31:00Z",
+     "description": "Over",
+     "price": "0.4700",
+     "marketId": 3495493,
+     "long": true,
+     "quote": {
+      "value": "0.4800",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6990221",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nba-phi-orl-2026-12-14-211pt5",
+     "createdAt": "2026-12-13T23:31:00Z",
+     "updatedAt": "2026-12-13T23:31:00Z",
+     "description": "Under",
+     "price": "0.4800",
+     "marketId": 3495493,
+     "long": false,
+     "quote": {
+      "value": "0.53",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.4700\",\"0.4800\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Over 211.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.4700",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.4800",
+    "currency": "USD"
+   },
+   "titleShort": "Over 211.5 points",
+   "ep3SyncedAt": "2026-12-13T23:31:00Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496398",
+   "question": "Will Joel Embiid record at least 40 combined points, rebounds and assists in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-pra-joeemb-gte40",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-13T23:35:55Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/phi/headshots/joel-embiid-a812f573cec27d09-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if Joel Embiid records 40 or more points plus rebounds plus assists (the cumulative sum of points, rebounds, and assists) in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-13T23:35:56Z",
+   "updatedAt": "2026-12-13T23:55:48Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_points_rebounds_assists",
+   "line": 40,
+   "marketSides": [
+    {
+     "id": "6992030",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pra-joeemb-gte40",
+     "createdAt": "2026-12-13T23:35:56Z",
+     "updatedAt": "2026-12-13T23:35:56Z",
+     "description": "Yes",
+     "price": "0.2800",
+     "marketId": 3496398,
+     "long": true,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.3200",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6992031",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pra-joeemb-gte40",
+     "createdAt": "2026-12-13T23:35:56Z",
+     "updatedAt": "2026-12-13T23:35:56Z",
+     "description": "No",
+     "price": "0.3200",
+     "marketId": 3496398,
+     "long": false,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.72",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.2800\",\"0.3200\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Joel Embiid 40+ points + rebounds + assists",
+   "color": "#eb174c",
+   "darkColor": "#425DB7",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.2800",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3200",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "40+",
+    "playerAbbreviation": "joeemb",
+    "playerId": 903,
+    "playerName": "Joel Embiid",
+    "statLabel": "P+R+A",
+    "teamId": 29
+   },
+   "titleShort": "Joel Embiid 40+ P+R+A",
+   "ep3SyncedAt": "2026-12-13T23:35:56Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496594",
+   "question": "Will LeBron James record at least 35 combined points, rebounds and assists in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-pra-lebjam-gte35",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-13T23:41:15Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/phi/headshots/lebron-james-ae4aa321b6e6f8db-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if LeBron James records 35 or more points plus rebounds plus assists (the cumulative sum of points, rebounds, and assists) in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-13T23:41:15Z",
+   "updatedAt": "2026-12-13T23:55:48Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_points_rebounds_assists",
+   "line": 35,
+   "marketSides": [
+    {
+     "id": "6992422",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pra-lebjam-gte35",
+     "createdAt": "2026-12-13T23:41:15Z",
+     "updatedAt": "2026-12-13T23:41:15Z",
+     "description": "Yes",
+     "price": "0.1800",
+     "marketId": 3496594,
+     "long": true,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.2600",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6992423",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pra-lebjam-gte35",
+     "createdAt": "2026-12-13T23:41:15Z",
+     "updatedAt": "2026-12-13T23:41:15Z",
+     "description": "No",
+     "price": "0.2600",
+     "marketId": 3496594,
+     "long": false,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.82",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.1800\",\"0.2600\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "LeBron James 35+ points + rebounds + assists",
+   "color": "#eb174c",
+   "darkColor": "#425DB7",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.1800",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.2600",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "35+",
+    "playerAbbreviation": "lebjam",
+    "playerId": 883,
+    "playerName": "LeBron James",
+    "statLabel": "P+R+A",
+    "teamId": 29
+   },
+   "titleShort": "LeBron James 35+ P+R+A",
+   "ep3SyncedAt": "2026-12-13T23:41:15Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496906",
+   "question": "Will Anthony Black record at least 20 points in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-pts-antbla-gte20",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-14T00:10:41Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/orl/headshots/anthony-black-86001584fd877493-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if Anthony Black records 20 or more points in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-14T00:10:41Z",
+   "updatedAt": "2026-12-14T00:26:05Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_points",
+   "line": 20,
+   "marketSides": [
+    {
+     "id": "6993046",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pts-antbla-gte20",
+     "createdAt": "2026-12-14T00:10:41Z",
+     "updatedAt": "2026-12-14T00:10:41Z",
+     "description": "Yes",
+     "price": "0.1200",
+     "marketId": 3496906,
+     "long": true,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.1600",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6993047",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pts-antbla-gte20",
+     "createdAt": "2026-12-14T00:10:41Z",
+     "updatedAt": "2026-12-14T00:10:41Z",
+     "description": "No",
+     "price": "0.1600",
+     "marketId": 3496906,
+     "long": false,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.88",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.1200\",\"0.1600\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Anthony Black 20+ points",
+   "color": "#007cc6",
+   "darkColor": "#4B6ECC",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.1200",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.1600",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "20+",
+    "playerAbbreviation": "antbla",
+    "playerId": 1192,
+    "playerName": "Anthony Black",
+    "seasonAverageLabel": "PPG",
+    "statLabel": "Pts",
+    "teamId": 28
+   },
+   "titleShort": "Anthony Black 20+ Pts",
+   "ep3SyncedAt": "2026-12-14T00:10:41Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496380",
+   "question": "Will Joel Embiid record at least 30 points in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-pts-joeemb-gte30",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-13T23:35:37Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/phi/headshots/joel-embiid-a812f573cec27d09-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if Joel Embiid records 30 or more points in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-13T23:35:37Z",
+   "updatedAt": "2026-12-13T23:55:48Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_points",
+   "line": 30,
+   "marketSides": [
+    {
+     "id": "6991994",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pts-joeemb-gte30",
+     "createdAt": "2026-12-13T23:35:37Z",
+     "updatedAt": "2026-12-13T23:35:37Z",
+     "description": "Yes",
+     "price": "0.1300",
+     "marketId": 3496380,
+     "long": true,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.1500",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6991995",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-pts-joeemb-gte30",
+     "createdAt": "2026-12-13T23:35:37Z",
+     "updatedAt": "2026-12-13T23:35:37Z",
+     "description": "No",
+     "price": "0.1500",
+     "marketId": 3496380,
+     "long": false,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#eb174c",
+       "dark": "#eb174c"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.87",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.1300\",\"0.1500\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Joel Embiid 30+ points",
+   "color": "#eb174c",
+   "darkColor": "#425DB7",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.1300",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.1500",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "30+",
+    "playerAbbreviation": "joeemb",
+    "playerId": 903,
+    "playerName": "Joel Embiid",
+    "seasonAverageLabel": "PPG",
+    "statLabel": "Pts",
+    "teamId": 29
+   },
+   "titleShort": "Joel Embiid 30+ Pts",
+   "ep3SyncedAt": "2026-12-13T23:35:37Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3070809",
+   "question": "Who will win in the upcoming basketball event PHI 76ers vs ORL Magic scheduled for December 15, 2026 at 12:00 AM UTC?",
+   "slug": "aec-nba-phi-orl-2026-12-14",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-11-30T05:01:43Z",
+   "description": "This market will settle to the winner of the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "moneyline",
+   "closed": false,
+   "createdAt": "2026-11-30T05:01:43Z",
+   "updatedAt": "2026-12-14T03:38:44Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_team_full_game_winner",
+   "marketSides": [
+    {
+     "id": "6140960",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "aec-nba-phi-orl-2026-12-14",
+     "createdAt": "2026-11-30T05:01:43Z",
+     "updatedAt": "2026-11-30T05:01:43Z",
+     "description": "76ers",
+     "price": "0.5500",
+     "marketId": 3070809,
+     "long": true,
+     "teamId": 29,
+     "team": {
+      "id": 29,
+      "name": "Philadelphia 76ers",
+      "abbreviation": "phi",
+      "league": "nba",
+      "record": "18-8",
+      "logo": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "alias": "Philadelphia 76ers",
+      "safeName": "76ers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "colorPrimary": "#eb174c",
+      "providerId": 7,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-phi/PHI_light_inset6.png",
+      "displayAbbreviation": "PHI",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "7"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ec87d-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "EDF03AD3C346"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-phi/PHI_dark_inset6.png",
+      "color": {
+       "light": "#EB174C",
+       "dark": "#A8383A"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.5600",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6140961",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "aec-nba-phi-orl-2026-12-14",
+     "createdAt": "2026-11-30T05:01:43Z",
+     "updatedAt": "2026-11-30T05:01:43Z",
+     "description": "Magic",
+     "price": "0.5600",
+     "marketId": 3070809,
+     "long": false,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007CC6",
+       "dark": "#4B6ECC"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.45",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"76ers\",\"Magic\"]",
+   "outcomePrices": "[\"0.5500\",\"0.5600\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "hidden": false,
+   "tags": [],
+   "title": "Philadelphia 76ers vs Orlando Magic",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.5500",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.5600",
+    "currency": "USD"
+   },
+   "titleShort": "PHI vs ORL",
+   "ep3SyncedAt": "2026-11-30T05:01:43Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496923",
+   "question": "Will Anthony Black record a double-double in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-dd-antbla",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-14T00:10:58Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/orl/headshots/anthony-black-86001584fd877493-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if Anthony Black records a double-double (10 or more in at least two of the following statistical categories: points, rebounds, assists, steals, or blocks) in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-14T00:10:58Z",
+   "updatedAt": "2026-12-14T00:26:05Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_double_double",
+   "marketSides": [
+    {
+     "id": "6993080",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-dd-antbla",
+     "createdAt": "2026-12-14T00:10:58Z",
+     "updatedAt": "2026-12-14T00:10:58Z",
+     "description": "Yes",
+     "price": "0.0600",
+     "marketId": 3496923,
+     "long": true,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.0900",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6993081",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-dd-antbla",
+     "createdAt": "2026-12-14T00:10:58Z",
+     "updatedAt": "2026-12-14T00:10:58Z",
+     "description": "No",
+     "price": "0.0900",
+     "marketId": 3496923,
+     "long": false,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.94",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.0600\",\"0.0900\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Anthony Black double-double",
+   "color": "#007cc6",
+   "darkColor": "#4B6ECC",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.0600",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.0900",
+    "currency": "USD"
+   },
+   "metadata": {
+    "playerAbbreviation": "antbla",
+    "playerId": 1192,
+    "playerName": "Anthony Black",
+    "statLabel": "DD",
+    "teamId": 28
+   },
+   "titleShort": "Anthony Black DD",
+   "ep3SyncedAt": "2026-12-14T00:10:58Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3496903",
+   "question": "Will Jalen Suggs record a double-double in PHI 76ers vs. ORL Magic?",
+   "slug": "astatc-nba-phi-orl-2026-12-14-dd-jalsug",
+   "endDate": "2026-12-29T00:00:00Z",
+   "category": "sports",
+   "startDate": "2026-12-14T00:10:38Z",
+   "image": "https://static.polymarket.us/images/teams/basketball/nba/orl/headshots/jalen-suggs-683f612e8556e54f-1024x845.png",
+   "imageDisplayType": "IMAGE_DISPLAY_TYPE_HEADSHOT",
+   "description": "This market will settle to Yes if Jalen Suggs records a double-double (10 or more in at least two of the following statistical categories: points, rebounds, assists, steals, or blocks) in the PHI 76ers vs ORL Magic professional basketball game scheduled for December 14, 2026 at 7:00PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking the court for any amount of playing time; otherwise, the market will settle to the last fair market price. The market will settle based on the first official game book released after the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-14T00:10:38Z",
+   "updatedAt": "2026-12-14T00:26:05Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T00:00:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "basketball_player_double_double",
+   "marketSides": [
+    {
+     "id": "6993040",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-dd-jalsug",
+     "createdAt": "2026-12-14T00:10:38Z",
+     "updatedAt": "2026-12-14T00:10:38Z",
+     "description": "Yes",
+     "price": "0.0400",
+     "marketId": 3496903,
+     "long": true,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.0800",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6993041",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nba-phi-orl-2026-12-14-dd-jalsug",
+     "createdAt": "2026-12-14T00:10:38Z",
+     "updatedAt": "2026-12-14T00:10:38Z",
+     "description": "No",
+     "price": "0.0800",
+     "marketId": 3496903,
+     "long": false,
+     "teamId": 28,
+     "team": {
+      "id": 28,
+      "name": "Orlando Magic",
+      "abbreviation": "orl",
+      "league": "nba",
+      "record": "12-11",
+      "logo": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "alias": "Orlando Magic",
+      "safeName": "Magic",
+      "homeIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "colorPrimary": "#007cc6",
+      "providerId": 5,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nba-orl/ORL_light_inset6.png",
+      "displayAbbreviation": "ORL",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "5"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "583ed157-fb46-11e1-82cb-f4ce4684ea4c"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "CC72CD00EB95"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nba-orl/ORL_dark_inset6.png",
+      "color": {
+       "light": "#007cc6",
+       "dark": "#007cc6"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.96",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.0400\",\"0.0800\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Jalen Suggs double-double",
+   "color": "#007cc6",
+   "darkColor": "#4B6ECC",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.0400",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.0800",
+    "currency": "USD"
+   },
+   "metadata": {
+    "playerAbbreviation": "jalsug",
+    "playerId": 1088,
+    "playerName": "Jalen Suggs",
+    "statLabel": "DD",
+    "teamId": 28
+   },
+   "titleShort": "Jalen Suggs DD",
+   "ep3SyncedAt": "2026-12-14T00:10:38Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "BASKETBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  }
+ ]
+}

@@ -1,0 +1,2183 @@
+{
+ "id": "330255",
+ "slug": "nfl-pit-jax-2026-12-14",
+ "title": "PIT Steelers vs. JAC Jaguars",
+ "startDate": "2026-12-15T01:15:00Z",
+ "startTime": "2026-12-15T01:15:00Z",
+ "markets": [
+  {
+   "id": "3125350",
+   "question": "Will the Pittsburgh Steelers cover 6.5 vs the Jacksonville Jaguars in PIT Steelers vs. JAC Jaguars?",
+   "slug": "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:05:51Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers covers a +6.5 point spread in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "spreads",
+   "closed": false,
+   "createdAt": "2026-12-01T19:05:51Z",
+   "updatedAt": "2026-12-14T03:39:08Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.005,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_full_game_spread",
+   "line": 6.5,
+   "marketSides": [
+    {
+     "id": "6250016",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+     "createdAt": "2026-12-01T19:05:51Z",
+     "updatedAt": "2026-12-01T19:05:51Z",
+     "description": "+6.50",
+     "price": "0.5150",
+     "marketId": 3125350,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#F5AE00",
+       "dark": "#FFB612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.5200",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6250017",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+     "createdAt": "2026-12-01T19:05:51Z",
+     "updatedAt": "2026-12-01T19:05:51Z",
+     "description": "-6.50",
+     "price": "0.5200",
+     "marketId": 3125350,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#0B6C7D"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.485",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"+6.50\",\"-6.50\"]",
+   "outcomePrices": "[\"0.5150\",\"0.5200\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_SPREAD",
+   "hidden": false,
+   "tags": [],
+   "title": "Jacksonville Jaguars wins by over 6.5 points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.5150",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.5200",
+    "currency": "USD"
+   },
+   "titleShort": "JAX -6.5",
+   "ep3SyncedAt": "2026-12-01T19:05:51Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3125338",
+   "question": "Will the Pittsburgh Steelers cover -1.5 vs the Jacksonville Jaguars in PIT Steelers vs. JAC Jaguars?",
+   "slug": "asc-nfl-pit-jax-2026-12-14-neg-1pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:05:47Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers covers a -1.5 point spread in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "spreads",
+   "closed": false,
+   "createdAt": "2026-12-01T19:05:47Z",
+   "updatedAt": "2026-12-14T03:39:08Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.005,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_full_game_spread",
+   "line": -1.5,
+   "marketSides": [
+    {
+     "id": "6249992",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-neg-1pt5",
+     "createdAt": "2026-12-01T19:05:47Z",
+     "updatedAt": "2026-12-01T19:05:47Z",
+     "description": "-1.50",
+     "price": "0.2600",
+     "marketId": 3125338,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#F5AE00",
+       "dark": "#FFB612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.2650",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6249993",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-neg-1pt5",
+     "createdAt": "2026-12-01T19:05:47Z",
+     "updatedAt": "2026-12-01T19:05:47Z",
+     "description": "+1.50",
+     "price": "0.2650",
+     "marketId": 3125338,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#0B6C7D"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.74",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"-1.50\",\"+1.50\"]",
+   "outcomePrices": "[\"0.2600\",\"0.2650\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_SPREAD",
+   "hidden": false,
+   "tags": [],
+   "title": "Pittsburgh Steelers wins by over 1.5 points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.2600",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.2650",
+    "currency": "USD"
+   },
+   "titleShort": "PIT -1.5",
+   "ep3SyncedAt": "2026-12-01T19:05:47Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3126260",
+   "question": "Will the total in PIT Steelers vs. JAC Jaguars be more than 42.5?",
+   "slug": "tsc-nfl-pit-jax-2026-12-14-total-42pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:10:02Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers and Jacksonville Jaguars combine for over 42.5 points in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-01T19:10:02Z",
+   "updatedAt": "2026-12-13T22:43:38Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.005,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_full_game_total",
+   "line": 42.5,
+   "marketSides": [
+    {
+     "id": "6251836",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-total-42pt5",
+     "createdAt": "2026-12-01T19:10:02Z",
+     "updatedAt": "2026-12-01T19:10:02Z",
+     "description": "Over",
+     "price": "0.3500",
+     "marketId": 3126260,
+     "long": true,
+     "quote": {
+      "value": "0.3600",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6251837",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-total-42pt5",
+     "createdAt": "2026-12-01T19:10:02Z",
+     "updatedAt": "2026-12-01T19:10:02Z",
+     "description": "Under",
+     "price": "0.3600",
+     "marketId": 3126260,
+     "long": false,
+     "quote": {
+      "value": "0.65",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.3500\",\"0.3600\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Over 42.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.3500",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3600",
+    "currency": "USD"
+   },
+   "titleShort": "Over 42.5 points",
+   "ep3SyncedAt": "2026-12-01T19:10:02Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3126261",
+   "question": "Will the total in PIT Steelers vs. JAC Jaguars be more than 43.5?",
+   "slug": "tsc-nfl-pit-jax-2026-12-14-total-43pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:10:02Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers and Jacksonville Jaguars combine for over 43.5 points in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-01T19:10:03Z",
+   "updatedAt": "2026-12-13T22:13:47Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.005,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_full_game_total",
+   "line": 43.5,
+   "marketSides": [
+    {
+     "id": "6251838",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-total-43pt5",
+     "createdAt": "2026-12-01T19:10:03Z",
+     "updatedAt": "2026-12-01T19:10:03Z",
+     "description": "Over",
+     "price": "0.3200",
+     "marketId": 3126261,
+     "long": true,
+     "quote": {
+      "value": "0.3300",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6251839",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-total-43pt5",
+     "createdAt": "2026-12-01T19:10:03Z",
+     "updatedAt": "2026-12-01T19:10:03Z",
+     "description": "Under",
+     "price": "0.3300",
+     "marketId": 3126261,
+     "long": false,
+     "quote": {
+      "value": "0.68",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.3200\",\"0.3300\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Over 43.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.3200",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3300",
+    "currency": "USD"
+   },
+   "titleShort": "Over 43.5 points",
+   "ep3SyncedAt": "2026-12-01T19:10:03Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3124602",
+   "question": "Will the Pittsburgh Steelers cover 3.5 vs the Jacksonville Jaguars in PIT Steelers vs. JAC Jaguars?",
+   "slug": "asc-nfl-pit-jax-2026-12-14-1h-pos-3pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:01:20Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers covers a +3.5 point spread in the first half of the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "spreads",
+   "closed": false,
+   "createdAt": "2026-12-01T19:01:20Z",
+   "updatedAt": "2026-12-14T02:54:39Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_first_half_spread",
+   "line": 3.5,
+   "marketSides": [
+    {
+     "id": "6248520",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-1h-pos-3pt5",
+     "createdAt": "2026-12-01T19:01:20Z",
+     "updatedAt": "2026-12-01T19:01:20Z",
+     "description": "+3.50",
+     "price": "0.4900",
+     "marketId": 3124602,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#F5AE00",
+       "dark": "#FFB612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.5000",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6248521",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-1h-pos-3pt5",
+     "createdAt": "2026-12-01T19:01:20Z",
+     "updatedAt": "2026-12-01T19:01:20Z",
+     "description": "-3.50",
+     "price": "0.5000",
+     "marketId": 3124602,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#0B6C7D"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.51",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"+3.50\",\"-3.50\"]",
+   "outcomePrices": "[\"0.4900\",\"0.5000\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_SPREAD",
+   "hidden": false,
+   "tags": [],
+   "title": "Jacksonville Jaguars wins by over 3.5 points in 1st half",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.4900",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.5000",
+    "currency": "USD"
+   },
+   "titleShort": "JAX -3.5 1H",
+   "ep3SyncedAt": "2026-12-01T19:01:20Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3124598",
+   "question": "Will the Pittsburgh Steelers cover 1.5 vs the Jacksonville Jaguars in PIT Steelers vs. JAC Jaguars?",
+   "slug": "asc-nfl-pit-jax-2026-12-14-1h-pos-1pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:01:19Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers covers a +1.5 point spread in the first half of the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "spreads",
+   "closed": false,
+   "createdAt": "2026-12-01T19:01:19Z",
+   "updatedAt": "2026-12-14T02:10:11Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_first_half_spread",
+   "line": 1.5,
+   "marketSides": [
+    {
+     "id": "6248512",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-1h-pos-1pt5",
+     "createdAt": "2026-12-01T19:01:19Z",
+     "updatedAt": "2026-12-01T19:01:19Z",
+     "description": "+1.50",
+     "price": "0.4100",
+     "marketId": 3124598,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#F5AE00",
+       "dark": "#FFB612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.4200",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6248513",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "asc-nfl-pit-jax-2026-12-14-1h-pos-1pt5",
+     "createdAt": "2026-12-01T19:01:19Z",
+     "updatedAt": "2026-12-01T19:01:19Z",
+     "description": "-1.50",
+     "price": "0.4200",
+     "marketId": 3124598,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#0B6C7D"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.59",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"+1.50\",\"-1.50\"]",
+   "outcomePrices": "[\"0.4100\",\"0.4200\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_SPREAD",
+   "hidden": false,
+   "tags": [],
+   "title": "Jacksonville Jaguars wins by over 1.5 points in 1st half",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.4100",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.4200",
+    "currency": "USD"
+   },
+   "titleShort": "JAX -1.5 1H",
+   "ep3SyncedAt": "2026-12-01T19:01:19Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3404440",
+   "question": "Will Michael Pittman Jr. record 20+ receiving yards?",
+   "slug": "astatc-nfl-pit-jax-2026-12-14-recyd-micpit-gte20",
+   "endDate": "2026-12-29T01:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-10T19:45:14Z",
+   "image": "https://static.polymarket.us/images/teams/football/nfl/pit/jerseys/11.png?v=20260904",
+   "description": "This market will settle to Yes if Michael Pittman Jr. records 20 or more receiving yards in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking at least one snap on offense, defense, or special teams, with a snap nullified by penalty counting; otherwise, the market will settle to the last fair market price. The market will settle based on the official box score at the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-10T19:45:14Z",
+   "updatedAt": "2026-12-14T00:41:23Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_player_receiving_yards",
+   "line": 20,
+   "marketSides": [
+    {
+     "id": "6808148",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-recyd-micpit-gte20",
+     "createdAt": "2026-12-10T19:45:14Z",
+     "updatedAt": "2026-12-10T19:45:14Z",
+     "description": "Yes",
+     "price": "0.3600",
+     "marketId": 3404440,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.3700",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6808149",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-recyd-micpit-gte20",
+     "createdAt": "2026-12-10T19:45:14Z",
+     "updatedAt": "2026-12-10T19:45:14Z",
+     "description": "No",
+     "price": "0.3700",
+     "marketId": 3404440,
+     "long": false,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.64",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.3600\",\"0.3700\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Michael Pittman Jr. 20+ receiving yards",
+   "color": "#ffb612",
+   "darkColor": "#ffb612",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.3600",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3700",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "20+",
+    "playerAbbreviation": "micpit",
+    "playerId": 4467,
+    "playerName": "Michael Pittman Jr.",
+    "seasonAverageLabel": "YPG",
+    "statLabel": "Rec Yds",
+    "teamId": 74
+   },
+   "titleShort": "Michael Pittman Jr. 20+ Rec Yds",
+   "ep3SyncedAt": "2026-12-10T19:45:14Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3407041",
+   "question": "Will Jaylen Warren record 25+ receiving yards?",
+   "slug": "astatc-nfl-pit-jax-2026-12-14-recyd-jaywar-gte25",
+   "endDate": "2026-12-29T01:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-10T20:45:22Z",
+   "image": "https://static.polymarket.us/images/teams/football/nfl/pit/jerseys/30.png?v=20260904",
+   "description": "This market will settle to Yes if Jaylen Warren records 25 or more receiving yards in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking at least one snap on offense, defense, or special teams, with a snap nullified by penalty counting; otherwise, the market will settle to the last fair market price. The market will settle based on the official box score at the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-10T20:45:22Z",
+   "updatedAt": "2026-12-10T20:59:07Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_player_receiving_yards",
+   "line": 25,
+   "marketSides": [
+    {
+     "id": "6813350",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-recyd-jaywar-gte25",
+     "createdAt": "2026-12-10T20:45:22Z",
+     "updatedAt": "2026-12-10T20:45:22Z",
+     "description": "Yes",
+     "price": "0.3300",
+     "marketId": 3407041,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.3600",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6813351",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-recyd-jaywar-gte25",
+     "createdAt": "2026-12-10T20:45:22Z",
+     "updatedAt": "2026-12-10T20:45:22Z",
+     "description": "No",
+     "price": "0.3600",
+     "marketId": 3407041,
+     "long": false,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.67",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.3300\",\"0.3600\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Jaylen Warren 25+ receiving yards",
+   "color": "#ffb612",
+   "darkColor": "#ffb612",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.3300",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3600",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "25+",
+    "playerAbbreviation": "jaywar",
+    "playerId": 4985,
+    "playerName": "Jaylen Warren",
+    "seasonAverageLabel": "YPG",
+    "statLabel": "Rec Yds",
+    "teamId": 74
+   },
+   "titleShort": "Jaylen Warren 25+ Rec Yds",
+   "ep3SyncedAt": "2026-12-10T20:45:22Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3124901",
+   "question": "Will the total in PIT Steelers vs. JAC Jaguars be more than 18.5?",
+   "slug": "tsc-nfl-pit-jax-2026-12-14-tt-pit-18pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:02:45Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers scores over 18.5 points in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-01T19:02:46Z",
+   "updatedAt": "2026-12-02T15:38:17Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_points_full_game_total",
+   "line": 18.5,
+   "marketSides": [
+    {
+     "id": "6249118",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-tt-pit-18pt5",
+     "createdAt": "2026-12-01T19:02:46Z",
+     "updatedAt": "2026-12-01T19:02:46Z",
+     "description": "Over",
+     "price": "0.3600",
+     "marketId": 3124901,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.3700",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6249119",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-tt-pit-18pt5",
+     "createdAt": "2026-12-01T19:02:46Z",
+     "updatedAt": "2026-12-01T19:02:46Z",
+     "description": "Under",
+     "price": "0.3700",
+     "marketId": 3124901,
+     "long": false,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.64",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.3600\",\"0.3700\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Pittsburgh Steelers over 18.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.3600",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3700",
+    "currency": "USD"
+   },
+   "metadata": {
+    "teamId": 74
+   },
+   "titleShort": "PIT over 18.5 points",
+   "ep3SyncedAt": "2026-12-02T15:38:17Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3124902",
+   "question": "Will the total in PIT Steelers vs. JAC Jaguars be more than 19.5?",
+   "slug": "tsc-nfl-pit-jax-2026-12-14-tt-pit-19pt5",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-01T19:02:46Z",
+   "description": "This market will settle to Yes if Pittsburgh Steelers scores over 19.5 points in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "totals",
+   "closed": false,
+   "createdAt": "2026-12-01T19:02:46Z",
+   "updatedAt": "2026-12-02T15:38:17Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_points_full_game_total",
+   "line": 19.5,
+   "marketSides": [
+    {
+     "id": "6249120",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-tt-pit-19pt5",
+     "createdAt": "2026-12-01T19:02:46Z",
+     "updatedAt": "2026-12-01T19:02:46Z",
+     "description": "Over",
+     "price": "0.3200",
+     "marketId": 3124902,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.3400",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6249121",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "tsc-nfl-pit-jax-2026-12-14-tt-pit-19pt5",
+     "createdAt": "2026-12-01T19:02:46Z",
+     "updatedAt": "2026-12-01T19:02:46Z",
+     "description": "Under",
+     "price": "0.3400",
+     "marketId": 3124902,
+     "long": false,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.68",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Over\",\"Under\"]",
+   "outcomePrices": "[\"0.3200\",\"0.3400\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_TOTAL",
+   "hidden": false,
+   "tags": [],
+   "title": "Pittsburgh Steelers over 19.5 total points",
+   "feeCoefficient": 0.11,
+   "spreadTotalSuffix": "points",
+   "bestBidQuote": {
+    "value": "0.3200",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.3400",
+    "currency": "USD"
+   },
+   "metadata": {
+    "teamId": 74
+   },
+   "titleShort": "PIT over 19.5 points",
+   "ep3SyncedAt": "2026-12-02T15:38:17Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/TSC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3408993",
+   "question": "Will CJ Williams record 1+ touchdowns?",
+   "slug": "astatc-nfl-pit-jax-2026-12-14-td-cjwil-gte1",
+   "endDate": "2026-12-29T01:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-10T23:30:23Z",
+   "image": "https://static.polymarket.us/images/teams/football/nfl/jax/jerseys/18.png?v=20260904",
+   "description": "This market will settle to Yes if CJ Williams records 1 or more touchdowns (excluding passing touchdowns) in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking at least one snap on offense, defense, or special teams, with a snap nullified by penalty counting; otherwise, the market will settle to the last fair market price. The market will settle based on the official box score at the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-10T23:30:23Z",
+   "updatedAt": "2026-12-14T03:25:34Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_player_touchdowns",
+   "line": 1,
+   "marketSides": [
+    {
+     "id": "6817254",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-td-cjwil-gte1",
+     "createdAt": "2026-12-10T23:30:23Z",
+     "updatedAt": "2026-12-10T23:30:23Z",
+     "description": "Yes",
+     "price": "0.0300",
+     "marketId": 3408993,
+     "long": true,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#006778"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.0500",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6817255",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-td-cjwil-gte1",
+     "createdAt": "2026-12-10T23:30:23Z",
+     "updatedAt": "2026-12-10T23:30:23Z",
+     "description": "No",
+     "price": "0.0500",
+     "marketId": 3408993,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#006778"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.97",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.0300\",\"0.0500\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "CJ Williams 1+ touchdowns",
+   "color": "#006778",
+   "darkColor": "#006778",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.0300",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.0500",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "1+",
+    "playerAbbreviation": "cjwil",
+    "playerId": 6686,
+    "playerName": "CJ Williams",
+    "statLabel": "TD",
+    "teamId": 62
+   },
+   "titleShort": "CJ Williams 1+ TD",
+   "ep3SyncedAt": "2026-12-10T23:30:23Z",
+   "minimumTradeQty": 0.01,
+   "rulesDisclaimer": "Anytime Touchdowns count every touchdown the player scores except passing touchdowns. Rushing, receiving, return and fumble-recovery touchdowns all count.",
+   "rulesDisclaimerPopup": false,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3378618",
+   "question": "Will Jaylen Warren record 2+ touchdowns?",
+   "slug": "astatc-nfl-pit-jax-2026-12-14-td-jaywar-gte2",
+   "endDate": "2026-12-29T01:15:00Z",
+   "category": "sports",
+   "startDate": "2026-12-10T01:15:14Z",
+   "image": "https://static.polymarket.us/images/teams/football/nfl/pit/jerseys/30.png?v=20260904",
+   "description": "This market will settle to Yes if Jaylen Warren records 2 or more touchdowns (excluding passing touchdowns) in the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. The listed player must participate in the game by taking at least one snap on offense, defense, or special teams, with a snap nullified by penalty counting; otherwise, the market will settle to the last fair market price. The market will settle based on the official box score at the conclusion of the game. For purposes of this market, stat corrections enforced after settlement will not count. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "props",
+   "closed": false,
+   "createdAt": "2026-12-10T01:15:15Z",
+   "updatedAt": "2026-12-10T01:40:25Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.01,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_player_touchdowns",
+   "line": 2,
+   "marketSides": [
+    {
+     "id": "6756506",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-td-jaywar-gte2",
+     "createdAt": "2026-12-10T01:15:15Z",
+     "updatedAt": "2026-12-10T01:15:15Z",
+     "description": "Yes",
+     "price": "0.0400",
+     "marketId": 3378618,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.0500",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6756507",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "astatc-nfl-pit-jax-2026-12-14-td-jaywar-gte2",
+     "createdAt": "2026-12-10T01:15:15Z",
+     "updatedAt": "2026-12-10T01:15:15Z",
+     "description": "No",
+     "price": "0.0500",
+     "marketId": 3378618,
+     "long": false,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#ffb612",
+       "dark": "#ffb612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.96",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Yes\",\"No\"]",
+   "outcomePrices": "[\"0.0400\",\"0.0500\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_PROP",
+   "hidden": false,
+   "tags": [],
+   "title": "Jaylen Warren 2+ touchdowns",
+   "color": "#ffb612",
+   "darkColor": "#ffb612",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.0400",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.0500",
+    "currency": "USD"
+   },
+   "metadata": {
+    "lineLabel": "2+",
+    "playerAbbreviation": "jaywar",
+    "playerId": 4985,
+    "playerName": "Jaylen Warren",
+    "statLabel": "TD",
+    "teamId": 74
+   },
+   "titleShort": "Jaylen Warren 2+ TD",
+   "ep3SyncedAt": "2026-12-10T01:15:15Z",
+   "minimumTradeQty": 0.01,
+   "rulesDisclaimer": "Anytime Touchdowns count every touchdown the player scores except passing touchdowns. Rushing, receiving, return and fumble-recovery touchdowns all count.",
+   "rulesDisclaimerPopup": false,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/ASTATC.pdf",
+   "protectedMarketAvailable": false
+  },
+  {
+   "id": "3073438",
+   "question": "Who will win in the upcoming football event Pittsburgh Steelers vs Jacksonville Jaguars scheduled for December 15, 2026 at 1:15 AM UTC?",
+   "slug": "aec-nfl-pit-jax-2026-12-14",
+   "endDate": "2026-12-29T06:15:00Z",
+   "category": "sports",
+   "startDate": "2026-11-30T07:00:11Z",
+   "description": "This market will settle to the winner of the Pittsburgh Steelers vs Jacksonville Jaguars professional football game scheduled for December 14, 2026 at 8:15PM ET (as of the listing of the event's first instrument). Overtime is included if played. If the game ends in a tie, the market will settle to $0.50. If the game is delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, the market will settle to the last fair market price. Outcome sourced from the relevant governing body.",
+   "active": true,
+   "marketType": "moneyline",
+   "closed": false,
+   "createdAt": "2026-11-30T07:00:11Z",
+   "updatedAt": "2026-12-14T03:38:44Z",
+   "archived": false,
+   "orderPriceMinTickSize": 0.0025,
+   "gameStartTime": "2026-12-15T01:15:00Z",
+   "manualActivation": false,
+   "sportsMarketType": "football_team_full_game_winner",
+   "marketSides": [
+    {
+     "id": "6146218",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "aec-nfl-pit-jax-2026-12-14",
+     "createdAt": "2026-11-30T07:00:11Z",
+     "updatedAt": "2026-11-30T07:00:11Z",
+     "description": "Steelers",
+     "price": "0.2775",
+     "marketId": 3073438,
+     "long": true,
+     "teamId": 74,
+     "team": {
+      "id": 74,
+      "name": "Pittsburgh Steelers",
+      "abbreviation": "pit",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/PIT.png",
+      "alias": "Steelers",
+      "safeName": "PIT Steelers",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "colorPrimary": "#ffb612",
+      "providerId": 28,
+      "ordering": "away",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "displayAbbreviation": "PIT",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "28"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "cb2f9f1f-ac67-424e-9e72-1475cb0ed398"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "727B3B3C78E8"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-pit/PIT_away.png",
+      "color": {
+       "light": "#F5AE00",
+       "dark": "#FFB612"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.2800",
+      "currency": "USD"
+     },
+     "tradable": true
+    },
+    {
+     "id": "6146219",
+     "marketSideType": "MARKET_SIDE_TYPE_INSTRUMENT",
+     "identifier": "aec-nfl-pit-jax-2026-12-14",
+     "createdAt": "2026-11-30T07:00:11Z",
+     "updatedAt": "2026-11-30T07:00:11Z",
+     "description": "Jaguars",
+     "price": "0.2800",
+     "marketId": 3073438,
+     "long": false,
+     "teamId": 62,
+     "team": {
+      "id": 62,
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "jax",
+      "league": "nfl",
+      "record": "8-4",
+      "logo": "https://polymarket-upload.s3.us-east-2.amazonaws.com/NFL+Team+Logos/JAX.png",
+      "alias": "Jaguars",
+      "safeName": "JAC Jaguars",
+      "homeIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "awayIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "colorPrimary": "#006778",
+      "providerId": 15,
+      "ordering": "home",
+      "longIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIcon": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "displayAbbreviation": "JAX",
+      "conference": "",
+      "providerIds": [
+       {
+        "provider": "PROVIDER_SPORTSDATAIO",
+        "providerId": "15"
+       },
+       {
+        "provider": "PROVIDER_SPORTRADAR",
+        "providerId": "f7ddd7fa-0bae-4f90-bc8e-669e4d6cf2de"
+       },
+       {
+        "provider": "PROVIDER_OPTICODDS",
+        "providerId": "9CCE4CA64CF2"
+       }
+      ],
+      "longIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_home.png",
+      "shortIconDark": "https://static.polymarket.us/images/teams/nfl-jax/JAX_away.png",
+      "color": {
+       "light": "#006778",
+       "dark": "#0B6C7D"
+      },
+      "imageDisplayType": "IMAGE_DISPLAY_TYPE_LOGO"
+     },
+     "quote": {
+      "value": "0.7225",
+      "currency": "USD"
+     },
+     "tradable": true
+    }
+   ],
+   "outcomes": "[\"Steelers\",\"Jaguars\"]",
+   "outcomePrices": "[\"0.2775\",\"0.2800\"]",
+   "ep3Status": "OPEN",
+   "status": "MARKET_STATUS_OPEN",
+   "assetPriceTerms": null,
+   "sportsMarketTypeV2": "SPORTS_MARKET_TYPE_MONEYLINE",
+   "hidden": false,
+   "tags": [],
+   "title": "PIT Steelers vs JAC Jaguars",
+   "feeCoefficient": 0.11,
+   "bestBidQuote": {
+    "value": "0.2775",
+    "currency": "USD"
+   },
+   "bestAskQuote": {
+    "value": "0.2800",
+    "currency": "USD"
+   },
+   "titleShort": "PIT vs JAX",
+   "ep3SyncedAt": "2026-11-30T07:00:11Z",
+   "minimumTradeQty": 0.01,
+   "comboEnabled": true,
+   "politics": null,
+   "eventSubcategory": "FOOTBALL",
+   "singlesRfqConfig": {
+    "enabled": true,
+    "midpointDeviation": 0.2,
+    "minOrderValueUsd": 500,
+    "maxQuoteAgeSeconds": 30,
+    "quoteWindows": [
+     {
+      "windowMs": "400"
+     }
+    ],
+    "ruleName": "singles-rfq-half-markets",
+    "version": "singles-half-markets-v3"
+   },
+   "contractTermsUrl": "https://www.polymarketexchange.com/files/product-terms/AEC.pdf",
+   "protectedMarketAvailable": false
+  }
+ ]
+}
