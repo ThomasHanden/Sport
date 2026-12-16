@@ -2,23 +2,38 @@
 
 Paste NFL or NBA matchups, press Scan, and see which bets on Kalshi and Polymarket look underpriced, why, and the highest price worth paying. The app only reads. It has no login and cannot place a bet.
 
-## Run it
+It is a Next.js app that runs on Vercel or on your own computer. The first version, in Python, [is still here](#the-python-version) and gives the same results.
+
+## Run it on your computer
+
+You need [Node.js 26](https://nodejs.org/en/download). In the folder that holds this file:
 
 ```
-cd /Users/tommyhanden/Projects/Sport
-.venv/bin/streamlit run app.py
+npm ci
+npm run build
+npm start
 ```
 
-On a new machine (Python 3.9 to 3.12), set it up first:
+Open http://localhost:3000 and scan. No credentials are needed.
 
-```
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-```
+The first scan of a league downloads its statistics: about 9 MB for the NFL and 5 MB for the NBA.
 
-The first scan downloads about 90 MB of statistics. After that a scan of two games takes under a minute, most of it spent reading Kalshi's list of recent combos.
+## Put it on Vercel
 
-No credentials are needed. One is optional and worth having: `ODDS_API_KEY`, from [the-odds-api.com](https://the-odds-api.com). It adds sportsbook odds for player props and NBA games, the independent check that lets more bets qualify as a Buy. Set it in the environment before launching. It is never saved to disk.
+1. **Import it.** At [vercel.com/new](https://vercel.com/new), choose this repository and press Deploy. There is nothing to configure.
+2. **Keep strangers out.** In the project, open Settings, then Deployment Protection, and set Vercel Authentication to All Deployments. Otherwise anyone who finds the address can run scans on your account and add to your track record.
+3. **Add a database.** Vercel keeps no files, so saved picks need somewhere to live. Open the project's Storage tab, add Turso and connect it to the project. That sets `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` for you.
+4. **Redeploy.** Vercel gives new settings only to new deployments.
+
+Without a database the app still scans. It just says that picks are not being saved.
+
+To bring along picks already saved on your computer, copy `.env.example` to `.env.local`, fill in the two Turso values, and run `npm run copy-record`. While those values stay in `.env.local`, the app on your computer uses that database too, so both share one track record. Remove them and it goes back to its own file.
+
+Long scans stay inside Vercel's 300-second limit because a scan is a series of short requests, one for each game and a few for parlays and lineups. Each request stops itself after 240 seconds, returns what it has and names what is missing.
+
+### Sportsbook odds (optional)
+
+A key from [the-odds-api.com](https://the-odds-api.com) adds sportsbook odds for player props and NBA games. They are the independent check that lets more bets qualify as a Buy. On Vercel, add `ODDS_API_KEY` under Settings, then Environment Variables, and redeploy. On your computer, put it in `.env.local`. Only the server reads it, and git ignores that file.
 
 ## What the labels mean
 
@@ -31,7 +46,7 @@ No credentials are needed. One is optional and worth having: `ODDS_API_KEY`, fro
 | Too thin | The price is good but too few contracts are on offer for your quantity. |
 | Unpriced idea | A combination the model likes that nobody is publicly offering. It shows the highest price worth considering. |
 
-To let the model decide alone, turn off "Need support besides the model" in the sidebar.
+To let the model decide alone, turn off "Need support besides the model" in the settings. Settings stay in your browser.
 
 ## How a pick is made
 
@@ -42,7 +57,7 @@ To let the model decide alone, turn off "Need support besides the model" in the 
 5. **Price your quantity.** The live order book is walked for the number of contracts you asked for, and exact fees and rounding are added. "Buy up to" is the highest price at which the low end still clears your minimum edge.
 6. **Check parlays.** Legs from one game are read from the same simulated games, so a quarterback's yards and a receiver's yards share the same throws. Chances are multiplied only across different games. A quoted parlay is a Buy only if the legs' own prices also make it worth more than it costs.
 
-Every scan saves its forecasts, quotes and picks to `data/sportscan.sqlite3` before the games start. "Grade finished games" on the Track record tab settles them.
+Every scan saves its forecasts, quotes and picks before the games start. "Grade finished games" on the Track record tab settles them.
 
 ## How good is it?
 
@@ -64,7 +79,7 @@ That last result is why a bet needs outside support to be called a Buy, and why 
 | Kickoff weather | [Open-Meteo](https://open-meteo.com), CC-BY-4.0 |
 | Sportsbook props and NBA odds (optional) | The Odds API, with your key |
 
-The Sources tab under each matchup lists every file used, with its link and time. If a feed fails, the scan finishes without it and says so.
+The server fetches all of it. The page in your browser talks only to this app. The Sources tab under each matchup lists every file used, with its link and time. If a feed fails, the scan finishes without it and says so.
 
 ## Known limits
 
@@ -77,14 +92,30 @@ The Sources tab under each matchup lists every file used, with its link and time
 
 ## Commands
 
+| Command | What it does |
+|---|---|
+| `npm run scan -- "Steelers at Jaguars" "Wizards at Celtics Dec 16"` | Scans from the terminal and saves the picks |
+| `npm run grade` | Settles saved picks and grades saved forecasts |
+| `npm run calibrate` | Rebuilds the backtest and the test against past Kalshi prices |
+| `npm run copy-record` | Copies picks saved on this computer to the Turso database |
+| `npm test` | Runs the tests |
+| `npm run compare -- NAME` | Checks this version against the Python one on recorded downloads, which [python_side.py](scripts/compare/python_side.py) makes |
+
+On your computer, picks go to `data/sportscan.sqlite3`. Terminal scans use the default settings, or the ones the Python version last saved, because settings made on the page stay in the browser.
+
+Rerun `calibrate` every few weeks so the forecast corrections and the price test include recent games. It updates [calibration.json](sportscan/models/calibration.json). Commit that file to update the app on Vercel. Kalshi keeps settled markets on its live service for about two months, and the app keeps its own copy of what it has read in `data/`.
+
+## The Python version
+
+It needs Python 3.9 to 3.12:
+
 ```
-.venv/bin/python -m sportscan.cli scan "Steelers at Jaguars" "Wizards at Celtics Dec 16"
-.venv/bin/python -m sportscan.cli grade
-.venv/bin/python -m sportscan.cli calibrate          # rebuild the backtest and the price test
-.venv/bin/python -m pytest -q
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run app.py
 ```
 
-Rerun `calibrate` every few weeks so the forecast corrections and the price test include recent games. Kalshi keeps settled markets on its live service for about two months, and the app keeps its own copy of what it has read.
+Both versions read the same calibration file and, on one computer, share the same saved picks. The Python commands are `.venv/bin/python -m sportscan.cli` with `scan`, `grade` or `calibrate`, and `.venv/bin/python -m pytest -q` runs its tests.
 
 ## If you or someone you know has a gambling problem
 

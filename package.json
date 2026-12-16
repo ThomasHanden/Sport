@@ -1,0 +1,39 @@
+{
+  "name": "sports-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only sports betting research for Kalshi and Polymarket",
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "scan": "tsx scripts/cli.ts scan",
+    "grade": "tsx scripts/cli.ts grade",
+    "calibrate": "tsx scripts/cli.ts calibrate",
+    "copy-record": "tsx scripts/copy-record.ts",
+    "compare": "tsx scripts/compare/compare.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "decimal.js": "10.6.0",
+    "hyparquet": "1.35.1",
+    "hyparquet-compressors": "1.1.5",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

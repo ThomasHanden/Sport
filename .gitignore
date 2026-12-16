@@ -8,3 +8,10 @@ data/
 # Never commit keys
 .env
 .streamlit/secrets.toml
+# Next.js
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.vercel/
